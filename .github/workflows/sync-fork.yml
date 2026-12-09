@@ -1,8 +1,7 @@
 name: Sync fork
 
 on:
-    schedule:
-        - cron: '17 4 * * *'
+    # Daily schedule disabled on this fork; run manually from the Actions tab if needed
     workflow_dispatch:
 
 jobs:
